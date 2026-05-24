@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Domain IP & Port Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌐 Domain IP & Port Checker</h1>
+    <p class="subtitle">IP, Ping, OS Detection & Scan Report</p>
+
+    <div class="input-card">
+      <input type="text" id="domainInput" placeholder="Enter domain (e.g. google.com)" />
+      <button onclick="checkDomain()">Scan</button>
+    </div>
+
+    <div id="result" class="result-card hidden">
+      <h2>Scan Result</h2>
+
+      <p><strong>Domain:</strong> <span id="resDomain"></span></p>
+      <p><strong>IP Address:</strong> <span id="resIP"></span></p>
+      <p><strong>Ping Status:</strong> <span id="resPing"></span></p>
+      <p><strong>Detected OS:</strong> <span id="resOS"></span></p>
+
+      <div class="ports">
+        <div class="port">
+          <span>HTTP (80)</span>
+          <span class="open">OPEN</span>
+        </div>
+        <div class="port">
+          <span>HTTPS (443)</span>
+          <span class="open">OPEN</span>
+        </div>
+      </div>
+
+      <hr class="divider">
+
+      <h3>Scan Report</h3>
+      <p id="scanReport"></p>
+    </div>
+
+    <div class="history-card">
+      <h2>Search History</h2>
+      <ul id="historyList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

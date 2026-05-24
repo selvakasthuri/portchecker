@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0b1220, #020617 70%);
+  min-height: 100vh;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 95%;
+  max-width: 650px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 6px;
+  font-size: 1.8rem;
+  color: #38bdf8;
+  text-shadow: 0 0 10px rgba(56,189,248,0.3);
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+  opacity: 0.75;
+}
+
+.input-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 20px;
+  border-radius: 14px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #1e293b;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+input:focus {
+  outline: none;
+  border-color: #38bdf8;
+  box-shadow: 0 0 8px rgba(56,189,248,0.4);
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 0 0 15px rgba(56,189,248,0.5);
+}
+
+.result-card,
+.history-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.hidden {
+  display: none;
+}
+
+.ports {
+  margin-top: 15px;
+}
+
+.port {
+  display: flex;
+  justify-content: space-between;
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.open {
+  color: #22c55e;
+  font-weight: bold;
+  text-shadow: 0 0 8px rgba(34,197,94,0.5);
+}
+
+.divider {
+  margin: 15px 0;
+  border: none;
+  border-top: 1px solid #1e293b;
+}
+
+.history-card ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.history-card li {
+  padding: 10px;
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
